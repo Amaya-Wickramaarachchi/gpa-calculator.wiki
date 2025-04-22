@@ -1,21 +1,9 @@
 # API Documentation
-The GPA Calculator API is a REST API for managing courses and calculating GPA, implemented as a Vercel serverless function.
+The GPA Calculator is a client-side application using LocalStorage for data storage. No server-side API is implemented.
 
 ## Specification
-View the full API specification in [docs/openapi.yaml](https://github.com/Amaya-Wickramaarachchi/gpa-calculator/blob/main/docs/openapi.yaml).
+View the placeholder OpenAPI 3.0 specification in [docs/openapi.yaml](https://github.com/Amaya-Wickramaarachchi/gpa-calculator/blob/main/docs/openapi.yaml).
 
-## Overview
-- **Base URL**: `https://gpa-calculator.vercel.app/api` (prod) or `/api` (local).
-- **Authentication**: API key via `X-API-Key` header.
-- **Endpoints**:
-  - `POST /courses`: Add a course.
-  - `GET /courses`: Retrieve all courses.
-  - `DELETE /courses`: Clear all courses.
-  - `GET /gpa`: Calculate GPA.
-
-## Example Request
-```bash
-curl -X POST https://gpa-calculator.vercel.app/api/courses \
-  -H "X-API-Key: gpa-calculator-key" \
-  -H "Content-Type: application/json" \
-  -d '{"name":"Math 101","grade":"A","credits":3}'
+## Notes
+- Reverted to LocalStorage to simplify the application, removing the server-side API.
+- Data is stored locally in the browser and persists across sessions.
