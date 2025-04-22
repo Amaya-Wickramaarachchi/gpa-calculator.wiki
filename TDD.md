@@ -17,6 +17,10 @@
 - **Vercel**: Free, scalable hosting.
 - **Justification**: Scalable (CDN), maintainable (modular code), cost-free.
 
+## Infrastructure
+- Vercel: Auto-configured via GitHub integration.
+- Settings: Framework (Next.js), Build (`npm run build`), Install (`npm install`).
+
 ## Security
 - Client-side validation prevents invalid inputs (e.g., negative credits).
 - No sensitive data stored (course names/grades only).
