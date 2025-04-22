@@ -83,8 +83,8 @@ Push changes to the repository.
 Connect to Vercel via the dashboard and deploy the feature/enhanced-landing-page branch.
 
 ## Documentation Structure
-- [Personas](personas.md): User profiles for students and advisors.
-- [Journey Maps](journey_maps.md): User interactions and pain points.
+- [Personas](https://github.com/Amaya-Wickramaarachchi/gpa-calculator/wiki/Personas): User profiles for students and advisors.
+- [Journey Maps](https://github.com/Amaya-Wickramaarachchi/gpa-calculator/wiki/journey_maps): User interactions and pain points.
 
 
 ## Contributing
