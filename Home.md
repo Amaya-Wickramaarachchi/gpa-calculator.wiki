@@ -82,6 +82,10 @@ npm run test
 Push changes to the repository.
 Connect to Vercel via the dashboard and deploy the feature/enhanced-landing-page branch.
 
+## Documentation Structure
+- [Personas](personas.md): User profiles for students and advisors.
+- [Journey Maps](journey_maps.md): User interactions and pain points.
+
 
 ## Contributing
 We welcome contributions to improve the GPA Calculator! To get started:
