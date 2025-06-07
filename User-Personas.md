@@ -1,4 +1,3 @@
-# User Personas - GPA Calculator Micro SaaS
 
 ## Persona 1: Dasun, the College Student
 
