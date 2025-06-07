@@ -69,7 +69,7 @@ LMS Integrations | High | Basic | Varies | No | No | Yes | Free
 </ul>
 </body></html><!--EndFragment-->
 
-<h2>2. Value Proposition</h2>
+<h1>2. Value Proposition</h1>
 **Value Proposition:** Take control of your studies with our easy GPA calculator, built for all students. Quickly calculate your GPA, track your grades, and share simple reports with teachers or advisors—all on a mobile-friendly app that helps you succeed.
 
 ### Why It’s Great for Students
@@ -96,8 +96,6 @@ LMS Integrations | High | Basic | Varies | No | No | Yes | Free
 * Competitive exams and applications require close GPA tracking.
 * Students applying abroad need tools to convert grades to global scales, like 4.0.
 
-
-
 ### Why Our Calculator Stands Out
 
 * Works for Everyone: Supports high school students, university students, and adult learners with any grading system.
@@ -106,6 +104,93 @@ LMS Integrations | High | Basic | Varies | No | No | Yes | Free
 * Share Results: Create easy reports to share with teachers or advisors for applications or advice.
 * Free and Affordable: Basic features are free, with extras like grade tracking at a low cost.
 
-This GPA calculator makes tracking and sharing your grades simple, helping you achieve your goals with confidence.
-</body>
-</html>
+# 3. Pricing Strategy
+
+The GPA calculator offers three plans—**Free**, **Pro**, and **Premium**—to cater to all students.  
+The **Free** plan attracts users with basic features, while paid plans add advanced GPA calculations, reports, and analytics.  
+Pricing aligns with other study apps ($5–$20/month) to stay competitive.
+
+---
+
+## Pricing Plans
+
+### Free ($0/month)
+- Basic GPA calculations (semester, 4.0 scale, or letter grades)
+- Track up to 2 semesters, stored locally on the device
+- Ideal for students needing quick GPA checks
+- Monetized via small ads
+
+### Pro ($9.99/month or $99.99/year)
+- Advanced GPA features (weighted GPA, custom scales)
+- Track up to 5 semesters, stored locally
+- Generate PDF reports for advisors
+- Designed for high school seniors and college students needing formal reports
+
+### Premium ($19.99/month or $179.99/year)
+- All Pro features plus:
+  - Unlimited semester tracking
+  - Grade trend analytics
+- Suitable for adult learners or serious students requiring comprehensive tracking
+
+---
+
+## Why These Prices?
+
+| Plan | Monthly Price | Yearly Price | Savings Compared to Monthly |
+|---------|----------------|--------------|------------------------------|
+| Free | $0 | $0 | — |
+| Pro | $9.99 | $99.99 | ~17% savings if yearly |
+| Premium | $19.99 | $179.99 | ~25% savings if yearly |
+
+**Market Context:**  
+- Free tools dominate but lack tracking/reporting features.  
+- Our paid plans provide valuable features at competitive prices, matching popular apps like Quizlet and Chegg.
+
+---
+
+## Unit Economics
+
+### Assumptions
+- **Users:** 10,000 monthly active
+  - Free: 9,000 (90%)
+  - Pro: 700 (7%) (`80% yearly at $99.99`, `20% monthly at $9.99`)
+  - Premium: 300 (3%) (`80% yearly at $179.99`, `20% monthly at $19.99`)
+
+### Revenue
+- **Free:** 9,000 × $0.01 = **$90/month** (ads)
+- **Pro:**  
+  - Yearly: 560 users × $99.99 ÷ 12 ≈ **$4,666/month**  
+  - Monthly: 140 users × $9.99 ≈ **$1,399/month**  
+  - **Total Pro Revenue:** **$6,065/month**  
+- **Premium:**  
+  - Yearly: 240 users × $179.99 ÷ 12 ≈ **$3,600/month**  
+  - Monthly: 60 users × $19.99 ≈ **$1,199/month**  
+  - **Total Premium Revenue:** **$4,799/month**
+
+### Total Revenue:  
+**$10,954/month**
+
+*Visual Revenue Breakdown:*
+
+```json
+{
+  "type": "pie",
+  "data": {
+    "labels": ["Free", "Pro", "Premium"],
+    "datasets": [{
+      "label": "Monthly Revenue by Plan",
+      "data": [90, 6065, 4799],
+      "backgroundColor": ["#36A2EB", "#FFCE56", "#FF6384"]
+    }]
+  },
+  "options": {
+    "responsive": true,
+    "plugins": {
+      "legend": { "position": "top", "labels": { "font": { "size": 14 } } },
+      "title": { "display": true, "text": "Revenue by Plan ($/Month)", "font": { "size": 16 } } }
+    }
+  }
+}```
+
+
+
